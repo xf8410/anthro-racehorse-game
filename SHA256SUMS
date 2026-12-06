@@ -1,10 +1,12 @@
-# 逐个分段的校验值（sha256）
-df0bbe105189a5d244a6b3745a1d1c3eea7ee8e507c07e462c1953643d762a2a  parts/main/main.apk.part-001
-e28f397ced83e831ffb557fff12652e83c5c19ea735cde50789ad13c1a94a319  parts/main/main.apk.part-002
-018e2328009f38a71bde223d8de5f47edd1f4d53d8b69e7989ddea3b87423c67  parts/main/main.apk.part-003
-3d4d07f2e7e30ec001b70b17289cbcdeaaa976f6f3a46c55ebf435390a61098c  parts/main/main.apk.part-004
-b161cf1851a31a355368a0d02421ab6cdd02639f8d8a9dac4c2e64b045be5fd7  parts/config/config.arm64_v8a.apk.part-001
-f8e3884cdefa310844457d8aab72ea51fb4b277074bcb1659e8852b8147f9f23  parts/config/config.arm64_v8a.apk.part-002
+# 赛马拟人游戏 客户端分包 —— 逐段校验值（sha256）
+3a2fe34be747c23eb83439b7fecbba35f27297ff8f4c2eb0d5a26445ba2cca13  parts/main/main.apk.part-001
+6f83e646351a230b48d50f4ff409c0f14216017ad71fe9d16a642b83146fb587  parts/main/main.apk.part-002
+76a7b91576b1e10a56383594ab747b8e199521ad6406041524a7a33335ca6af4  parts/main/main.apk.part-003
+154526710efaf16c54775f07404eadb0dcb00566c43b92942b61603062e6f9c4  parts/main/main.apk.part-004
+6dc92cc7803a4b2a5d4d5a3e21bd23c2448b504618590313114ce4c81b447682  parts/main/main.apk.part-005
+1d82247ec491c09a55de0fe302bccb5166aded4fa6aa1078e806d808656c08d9  parts/config/config.arm64_v8a.apk.part-001
+992f99dc91bc9a98afa5e0edc66954552fe716754052f829563df89648f0bf00  parts/config/config.arm64_v8a.apk.part-002
+15f15f047794f7bce3ab9c75d208f4bc7a8c72b30a41af468c29b3ea39891fb6  parts/config/config.arm64_v8a.apk.part-003
 
 # 拼接完成后的整包校验值（sha256）
 62c9206c6d02b624b9bbc0b4d8f9cfe62a54de2b7b066062c4db2b2f325d53ca  main.apk                  (151166206 字节)

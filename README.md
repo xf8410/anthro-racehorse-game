@@ -1,7 +1,7 @@
 # 赛马拟人游戏 · Android 客户端分包存档
 
 一款把**赛马拟人化**为角色的养成 + 竞速手游，这里放的是它的 Android 客户端安装包。
-因为 GitHub 对单个文件有大小限制，整包被切成若干段（每段 45 MiB）分别存放 —— clone 或下载本仓库后，按下面的步骤拼回去就是原始 APK。
+因为 GitHub 对单个文件有大小限制，整包被切成若干段（每段 30 MiB）分别存放 —— clone 或下载本仓库后，按下面的步骤拼回去就是原始 APK。
 
 - 游戏类型：赛马拟人（角色 = 拟人化的赛马）· 育成 · 实时竞速
 - 客户端结构：**Split APK**，一个主包 + 一个 `arm64_v8a` 配置分包
@@ -15,13 +15,15 @@
 .
 ├── parts/
 │   ├── main/
-│   │   ├── main.apk.part-001          45 MiB
-│   │   ├── main.apk.part-002          45 MiB
-│   │   ├── main.apk.part-003          45 MiB
-│   │   └── main.apk.part-004           9.16 MiB
+│   │   ├── main.apk.part-001          30 MiB
+│   │   ├── main.apk.part-002          30 MiB
+│   │   ├── main.apk.part-003          30 MiB
+│   │   ├── main.apk.part-004          30 MiB
+│   │   └── main.apk.part-005          24.2 MiB
 │   └── config/
-│       ├── config.arm64_v8a.apk.part-001   45 MiB
-│       └── config.arm64_v8a.apk.part-002   37.75 MiB
+│       ├── config.arm64_v8a.apk.part-001   30 MiB
+│       ├── config.arm64_v8a.apk.part-002   30 MiB
+│       └── config.arm64_v8a.apk.part-003   22.8 MiB
 ├── SHA256SUMS          每段 + 整包的 sha256
 ├── manifest.json       分段清单（字节数 / sha256）
 ├── merge.sh            Linux / macOS / Termux 一键拼接
@@ -51,7 +53,7 @@ cat parts/main/main.apk.part-*              > main.apk
 cat parts/config/config.arm64_v8a.apk.part-* > config.arm64_v8a.apk
 ```
 
-MT 管理器图形操作：进入 `parts/main/` → 长按 `main.apk.part-001` → **合并文件** → 按 001→004 勾选全部段 → 输出文件名填 `main.apk`；`config` 目录同理（001→002）。
+MT 管理器图形操作：进入 `parts/main/` → 长按 `main.apk.part-001` → **合并文件** → 按 001→005 勾选全部段 → 输出文件名填 `main.apk`；`config` 目录同理（001→002）。
 
 ### Linux / macOS
 
@@ -64,8 +66,8 @@ bash merge.sh
 ### Windows（cmd）
 
 ```bat
-copy /b parts\main\main.apk.part-001+parts\main\main.apk.part-002+parts\main\main.apk.part-003+parts\main\main.apk.part-004 main.apk
-copy /b parts\config\config.arm64_v8a.apk.part-001+parts\config\config.arm64_v8a.apk.part-002 config.arm64_v8a.apk
+copy /b parts\main\main.apk.part-001+parts\main\main.apk.part-002+parts\main\main.apk.part-003+parts\main\main.apk.part-004+parts\main\main.apk.part-005 main.apk
+copy /b parts\config\config.arm64_v8a.apk.part-001+parts\config\config.arm64_v8a.apk.part-002+parts\config\config.arm64_v8a.apk.part-003 config.arm64_v8a.apk
 ```
 
 ### Windows（PowerShell）
@@ -128,12 +130,14 @@ adb install-multiple -r -d main.apk config.arm64_v8a.apk
 
 | # | 文件 | 字节数 | sha256（前 16 位） |
 | --: | --- | ---: | --- |
-| 1 | `parts/main/main.apk.part-001` | 47,185,920 | `df0bbe105189a5d2` |
-| 2 | `parts/main/main.apk.part-002` | 47,185,920 | `e28f397ced83e831` |
-| 3 | `parts/main/main.apk.part-003` | 47,185,920 | `018e2328009f38a7` |
-| 4 | `parts/main/main.apk.part-004` | 9,608,446 | `3d4d07f2e7e30ec0` |
-| 5 | `parts/config/config.arm64_v8a.apk.part-001` | 47,185,920 | `b161cf1851a31a35` |
-| 6 | `parts/config/config.arm64_v8a.apk.part-002` | 39,589,970 | `f8e3884cdefa3108` |
+| 1 | `parts/main/main.apk.part-001` | 31,457,280 | `3a2fe34be747c23e` |
+| 2 | `parts/main/main.apk.part-002` | 31,457,280 | `6f83e646351a230b` |
+| 3 | `parts/main/main.apk.part-003` | 31,457,280 | `76a7b91576b1e10a` |
+| 4 | `parts/main/main.apk.part-004` | 31,457,280 | `154526710efaf16c` |
+| 5 | `parts/main/main.apk.part-005` | 25,337,086 | `6dc92cc7803a4b2a` |
+| 6 | `parts/config/config.arm64_v8a.apk.part-001` | 31,457,280 | `1d82247ec491c09a` |
+| 7 | `parts/config/config.arm64_v8a.apk.part-002` | 31,457,280 | `992f99dc91bc9a98` |
+| 8 | `parts/config/config.arm64_v8a.apk.part-003` | 23,861,330 | `15f15f047794f7bc` |
 
 完整 hash 见 `SHA256SUMS` / `manifest.json`。
 

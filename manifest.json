@@ -2,26 +2,32 @@
   {
     "group": "main",
     "name": "main.apk.part-001",
-    "bytes": 47185920,
-    "sha256": "df0bbe105189a5d244a6b3745a1d1c3eea7ee8e507c07e462c1953643d762a2a"
+    "bytes": 31457280,
+    "sha256": "3a2fe34be747c23eb83439b7fecbba35f27297ff8f4c2eb0d5a26445ba2cca13"
   },
   {
     "group": "main",
     "name": "main.apk.part-002",
-    "bytes": 47185920,
-    "sha256": "e28f397ced83e831ffb557fff12652e83c5c19ea735cde50789ad13c1a94a319"
+    "bytes": 31457280,
+    "sha256": "6f83e646351a230b48d50f4ff409c0f14216017ad71fe9d16a642b83146fb587"
   },
   {
     "group": "main",
     "name": "main.apk.part-003",
-    "bytes": 47185920,
-    "sha256": "018e2328009f38a71bde223d8de5f47edd1f4d53d8b69e7989ddea3b87423c67"
+    "bytes": 31457280,
+    "sha256": "76a7b91576b1e10a56383594ab747b8e199521ad6406041524a7a33335ca6af4"
   },
   {
     "group": "main",
     "name": "main.apk.part-004",
-    "bytes": 9608446,
-    "sha256": "3d4d07f2e7e30ec001b70b17289cbcdeaaa976f6f3a46c55ebf435390a61098c"
+    "bytes": 31457280,
+    "sha256": "154526710efaf16c54775f07404eadb0dcb00566c43b92942b61603062e6f9c4"
+  },
+  {
+    "group": "main",
+    "name": "main.apk.part-005",
+    "bytes": 25337086,
+    "sha256": "6dc92cc7803a4b2a5d4d5a3e21bd23c2448b504618590313114ce4c81b447682"
   },
   {
     "group": "main",
@@ -33,14 +39,20 @@
   {
     "group": "config",
     "name": "config.arm64_v8a.apk.part-001",
-    "bytes": 47185920,
-    "sha256": "b161cf1851a31a355368a0d02421ab6cdd02639f8d8a9dac4c2e64b045be5fd7"
+    "bytes": 31457280,
+    "sha256": "1d82247ec491c09a55de0fe302bccb5166aded4fa6aa1078e806d808656c08d9"
   },
   {
     "group": "config",
     "name": "config.arm64_v8a.apk.part-002",
-    "bytes": 39589970,
-    "sha256": "f8e3884cdefa310844457d8aab72ea51fb4b277074bcb1659e8852b8147f9f23"
+    "bytes": 31457280,
+    "sha256": "992f99dc91bc9a98afa5e0edc66954552fe716754052f829563df89648f0bf00"
+  },
+  {
+    "group": "config",
+    "name": "config.arm64_v8a.apk.part-003",
+    "bytes": 23861330,
+    "sha256": "15f15f047794f7bce3ab9c75d208f4bc7a8c72b30a41af468c29b3ea39891fb6"
   },
   {
     "group": "config",
