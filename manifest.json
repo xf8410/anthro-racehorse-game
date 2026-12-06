@@ -1,0 +1,52 @@
+[
+  {
+    "group": "main",
+    "name": "main.apk.part-001",
+    "bytes": 47185920,
+    "sha256": "df0bbe105189a5d244a6b3745a1d1c3eea7ee8e507c07e462c1953643d762a2a"
+  },
+  {
+    "group": "main",
+    "name": "main.apk.part-002",
+    "bytes": 47185920,
+    "sha256": "e28f397ced83e831ffb557fff12652e83c5c19ea735cde50789ad13c1a94a319"
+  },
+  {
+    "group": "main",
+    "name": "main.apk.part-003",
+    "bytes": 47185920,
+    "sha256": "018e2328009f38a71bde223d8de5f47edd1f4d53d8b69e7989ddea3b87423c67"
+  },
+  {
+    "group": "main",
+    "name": "main.apk.part-004",
+    "bytes": 9608446,
+    "sha256": "3d4d07f2e7e30ec001b70b17289cbcdeaaa976f6f3a46c55ebf435390a61098c"
+  },
+  {
+    "group": "main",
+    "name": "(whole)",
+    "bytes": 151166206,
+    "sha256": "62c9206c6d02b624b9bbc0b4d8f9cfe62a54de2b7b066062c4db2b2f325d53ca",
+    "whole": true
+  },
+  {
+    "group": "config",
+    "name": "config.arm64_v8a.apk.part-001",
+    "bytes": 47185920,
+    "sha256": "b161cf1851a31a355368a0d02421ab6cdd02639f8d8a9dac4c2e64b045be5fd7"
+  },
+  {
+    "group": "config",
+    "name": "config.arm64_v8a.apk.part-002",
+    "bytes": 39589970,
+    "sha256": "f8e3884cdefa310844457d8aab72ea51fb4b277074bcb1659e8852b8147f9f23"
+  },
+  {
+    "group": "config",
+    "name": "(whole)",
+    "bytes": 86775890,
+    "sha256": "365755f62821a1dcc99a8bbed6230ed2eccae0b27f9ae579654e7079080f838d",
+    "whole": true
+  }
+]
