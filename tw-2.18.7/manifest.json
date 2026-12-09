@@ -1,0 +1,79 @@
+{
+  "title": "赛马拟人游戏 · 台服（繁體中文）Android 客户端分包存档",
+  "region": "TW",
+  "package": "com.komoe.kmumamusumegp",
+  "versionName": "2.18.7",
+  "label": "賽馬娘Pretty Derby",
+  "abi": "arm64-v8a",
+  "apkType": "split",
+  "volumeBytes": 31457280,
+  "generatedAt": "2026-12-09T03:12:49.067Z",
+  "packages": [
+    {
+      "name": "main.apk",
+      "dir": "main",
+      "bytes": 192267813,
+      "sha256": "1887112fdcacc2f4e04e16d1d4f6a5615f1f64f3caac35597ff045365fffad9e",
+      "parts": 7
+    },
+    {
+      "name": "config.arm64_v8a.apk",
+      "dir": "config",
+      "bytes": 82786095,
+      "sha256": "488e2abc7f50969d4930cde4ff2974b36ab1d3f2fdf761e5db1d9f054ea18b37",
+      "parts": 3
+    }
+  ],
+  "files": [
+    {
+      "path": "tw-2.18.7/parts/main/main.apk.part-001",
+      "bytes": 31457280,
+      "sha256": "01a92eb7cccf7fc7c0cfa0a0ef78f19f39e0ce916450d349ae9eda7c4cd5b56f"
+    },
+    {
+      "path": "tw-2.18.7/parts/main/main.apk.part-002",
+      "bytes": 31457280,
+      "sha256": "eaf09d09c3351c883c9b2f9cc9351b9a28f9ae126fd5bad87b5574214dc3af99"
+    },
+    {
+      "path": "tw-2.18.7/parts/main/main.apk.part-003",
+      "bytes": 31457280,
+      "sha256": "fb8e097ff3f322658af5a718eadf7eae4ef9536ff4784d18c3e5637da59e2282"
+    },
+    {
+      "path": "tw-2.18.7/parts/main/main.apk.part-004",
+      "bytes": 31457280,
+      "sha256": "17a86f00950a655de5036df35165b94fd490d593a7c1a836e977af653d146fcc"
+    },
+    {
+      "path": "tw-2.18.7/parts/main/main.apk.part-005",
+      "bytes": 31457280,
+      "sha256": "60e60df99689abe02921a6a2819bf55e02fb22dbb0bd975c62e5aaa1f5f7f2c8"
+    },
+    {
+      "path": "tw-2.18.7/parts/main/main.apk.part-006",
+      "bytes": 31457280,
+      "sha256": "72b65acc08cbbc08640984bab98a427f5562d0500d96b1d9513c91f692a90a0c"
+    },
+    {
+      "path": "tw-2.18.7/parts/main/main.apk.part-007",
+      "bytes": 3524133,
+      "sha256": "f110fd66b55edf7e9b6ad8875c817a744a70754db6f5926a99b45a077660db82"
+    },
+    {
+      "path": "tw-2.18.7/parts/config/config.arm64_v8a.apk.part-001",
+      "bytes": 31457280,
+      "sha256": "efb00ab7caec4b75533812f4e95ac16d88e420e4771cc9affb372ea21ab492c7"
+    },
+    {
+      "path": "tw-2.18.7/parts/config/config.arm64_v8a.apk.part-002",
+      "bytes": 31457280,
+      "sha256": "749d75c15d1a1c971a78f141f03c1ec0ea98544a269421a77855b0b1058c3405"
+    },
+    {
+      "path": "tw-2.18.7/parts/config/config.arm64_v8a.apk.part-003",
+      "bytes": 19871535,
+      "sha256": "b2c375ca215a05f2177d7845d1e8232500dbd98172878f4bf8f933441ce1cadf"
+    }
+  ]
+}
